@@ -730,6 +730,27 @@ main,
     position: static;
     margin-top: 28px;
   }
+  /* Phones/tablets: the 3D scene sits behind the headline, not below the fold. */
+  html[data-mode='lite'] .hero__visual {
+    position: static;
+  }
+  html[data-mode='lite'] .hero__stage {
+    position: absolute;
+    top: 0;
+    right: -16%;
+    width: 80%;
+    max-width: 440px;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 0;
+  }
+  html[data-mode='lite'] .hero__copy {
+    position: relative;
+    z-index: 1;
+  }
+  html[data-mode='lite'] .portrait {
+    margin-top: 0;
+  }
 }
 
 /* ---------- About intro ---------- */
