@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  pages: read # configure-pages in the build job looks up the Pages site
 
 concurrency:
   group: pages
