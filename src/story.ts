@@ -18,7 +18,7 @@ export type Mode = 'full' | 'lite' | 'static'
 
 /**
  * full   — desktop with WebGL: fixed 3D world + pinned scroll sequences.
- * lite   — small/touch screens with WebGL: simple hero-only scene, no pinning.
+ * lite   — narrow or portrait screens with WebGL: simple hero-only scene, no pinning.
  * static — reduced motion, no WebGL or low-power device: no canvas, same content.
  */
 export function detectMode(): Mode {
@@ -32,6 +32,6 @@ export function detectMode(): Mode {
   }
   const nav = navigator as Navigator & { deviceMemory?: number }
   if ((nav.deviceMemory ?? 8) < 2) return 'static'
-  if (!mq('(min-width: 960px)') || !mq('(pointer: fine)') || (nav.hardwareConcurrency ?? 8) < 4) return 'lite'
+  if (!mq('(min-width: 960px) and (orientation: landscape)') || (nav.hardwareConcurrency ?? 8) < 4) return 'lite'
   return 'full'
 }

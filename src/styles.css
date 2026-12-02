@@ -499,6 +499,13 @@ main,
   align-content: center;
   padding: clamp(32px, 5vw, 64px) 0 96px;
 }
+/* Tall screens (phone "desktop site", portrait tablets): don't centre the hero in a huge empty box. */
+@media (orientation: portrait) {
+  .hero,
+  html[data-mode='full'] .intro {
+    min-height: 0;
+  }
+}
 .hero__grid {
   display: grid;
   gap: 40px;
