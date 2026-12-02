@@ -599,6 +599,14 @@ ul {
   border-radius: 28px;
   object-fit: cover;
 }
+.about__portrait img {
+  max-width: 440px;
+  height: auto;
+  aspect-ratio: auto;
+  background: var(--blue-soft);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
 .monogram-card {
   position: relative;
   display: grid;

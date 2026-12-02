@@ -14,8 +14,8 @@ export const profile = {
   linkedinLabel: 'linkedin.com/in/sonu-rajbhar-9a6899265',
   // Path inside /public. Replace the PDF file to update the resume.
   resume: 'Sonu-Gopinath-Rajbhar-Resume.pdf',
-  // Set to e.g. 'assets/portrait.jpg' after adding a real photo to public/assets/.
-  portrait: null as string | null,
+  // Photo in public/assets/. Set to null to show the "SR" monogram card instead.
+  portrait: 'assets/portrait.webp' as string | null,
   languages: ['English', 'Hindi'],
 }
 

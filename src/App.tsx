@@ -75,7 +75,7 @@ export default function App() {
           <div className="container about">
             <div className="about__portrait" data-reveal>
               {profile.portrait ? (
-                <img src={import.meta.env.BASE_URL + profile.portrait} alt={`Portrait of ${profile.name}`} width="480" height="600" loading="lazy" />
+                <img src={import.meta.env.BASE_URL + profile.portrait} alt={`Portrait of ${profile.name}`} width="1278" height="1230" loading="lazy" decoding="async" />
               ) : (
                 <div className="monogram-card" role="img" aria-label={`${profile.name} monogram`}>
                   <span className="monogram-card__letters" aria-hidden="true">{profile.initials}</span>
